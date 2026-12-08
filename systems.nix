@@ -5,23 +5,23 @@
   fetchurl,
 }: {
   x86_64-linux = fetchzip {
-    url = "https://vscode.download.prss.microsoft.com/dbazure/download/insider/0c612946931942497360d5b93f469aad99dcc113/code-insider-x64-1796405668.tar.gz";
-    hash = "sha256-5quXIyGR4FNbXxV+6eLPe2xNiDWCPwlAvnA/jzb0Kuo=";
+    url = "https://vscode.download.prss.microsoft.com/dbazure/download/insider/be5531a90f90f4b542c62017a78e08091a72a3e3/code-insider-x64-1796693968.tar.gz";
+    hash = "sha256-+AduhORJBICx0V8QS3az5DzS/Fm+vzLP0htLrBLOCwU=";
   };
   aarch64-linux = fetchzip {
-    url = "https://vscode.download.prss.microsoft.com/dbazure/download/insider/0c612946931942497360d5b93f469aad99dcc113/code-insider-arm64-1796405680.tar.gz";
-    hash = "sha256-kBMge2t+bYUMDIBdrh/lq90iuxwDqzvSQMia1p9BLac=";
+    url = "https://vscode.download.prss.microsoft.com/dbazure/download/insider/be5531a90f90f4b542c62017a78e08091a72a3e3/code-insider-arm64-1796693941.tar.gz";
+    hash = "sha256-Pzh3eDFSwPITYXR12UQSRmkOG66ZBQFnzkJznAZ0KoE=";
   };
   armv7l-linux = fetchzip {
-    url = "https://vscode.download.prss.microsoft.com/dbazure/download/insider/0c612946931942497360d5b93f469aad99dcc113/code-insider-armhf-1796405420.tar.gz";
-    hash = "sha256-WZ4Pr6yerm72gNkbOt/Co/hgSpDFpSTkRXGGU8eWaP8=";
+    url = "https://vscode.download.prss.microsoft.com/dbazure/download/insider/be5531a90f90f4b542c62017a78e08091a72a3e3/code-insider-armhf-1796693749.tar.gz";
+    hash = "sha256-VNeASeJ6Rp3M5+/S8E7jpLXZEAGTtYTg32+E6HrTi4A=";
   };
   x86_64-darwin = fetchurl {
-    url = "https://vscode.download.prss.microsoft.com/dbazure/download/insider/0c612946931942497360d5b93f469aad99dcc113/VSCode-darwin-x64.dmg";
-    hash = "sha256-Bi8aU6wXCOtz5E8G9R9K77JrA+0htEdNJc1+pC96bU4=";
+    url = "https://vscode.download.prss.microsoft.com/dbazure/download/insider/be5531a90f90f4b542c62017a78e08091a72a3e3/VSCode-darwin-x64.dmg";
+    hash = "sha256-6En4AHx+wO2xLKAPA/pwU/VlMoGgT8z/t6aZg1b0+0E=";
   };
   aarch64-darwin = fetchurl {
-    url = "https://vscode.download.prss.microsoft.com/dbazure/download/insider/0c612946931942497360d5b93f469aad99dcc113/VSCode-darwin-arm64.dmg";
-    hash = "sha256-UVmpxf+gCPiK3FAK1pnMqqQx56LgCO1OZ4KnD9EU16E=";
+    url = "https://vscode.download.prss.microsoft.com/dbazure/download/insider/be5531a90f90f4b542c62017a78e08091a72a3e3/VSCode-darwin-arm64.dmg";
+    hash = "sha256-XlwU8AUGk/ma+Jvxfl9BDXIj+sMhFv/4fDB9cxUrTfA=";
   };
 }
