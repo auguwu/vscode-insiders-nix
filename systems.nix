@@ -5,23 +5,19 @@
   fetchurl,
 }: {
   x86_64-linux = fetchzip {
-    url = "https://vscode.download.prss.microsoft.com/dbazure/download/insider/29995c8b2db54a35ddb7b6c1fef20e4238828481/code-insider-x64-1797251690.tar.gz";
-    hash = "sha256-EoZe0U5ZFJ3EWv5O3TSu4aT/A5io4EyLfd05a8smyGg=";
+    url = "https://vscode.download.prss.microsoft.com/dbazure/download/insider/c8a9e84ff2ee7145a054e64601e1e08d43ac3951/code-insider-x64-1797639268.tar.gz";
+    hash = "sha256-7ikx2KMs9QhYBraYAvUGTbepI0JUsmstqS4aCF1nq/w=";
   };
   aarch64-linux = fetchzip {
-    url = "https://vscode.download.prss.microsoft.com/dbazure/download/insider/29995c8b2db54a35ddb7b6c1fef20e4238828481/code-insider-arm64-1797251672.tar.gz";
-    hash = "sha256-EkeVk1L4ijqyphMzxs3eNCWMaCyLSG88gNb7xy+iNSQ=";
-  };
-  armv7l-linux = fetchzip {
-    url = "https://vscode.download.prss.microsoft.com/dbazure/download/insider/20d998eddb6e754209acfd380463fa0567ac93c2/code-insider-armhf-1796980974.tar.gz";
-    hash = "sha256-lWzKmpJSpStjSwvuM2zwSlGUKMzC5Iq4naH2hfXIbI8=";
+    url = "https://vscode.download.prss.microsoft.com/dbazure/download/insider/c8a9e84ff2ee7145a054e64601e1e08d43ac3951/code-insider-arm64-1797639226.tar.gz";
+    hash = "sha256-0SWjfzOz3ZaK7xEHAD5IJ1TCTL3QBsf/FcjdlLbmxiU=";
   };
   x86_64-darwin = fetchurl {
-    url = "https://vscode.download.prss.microsoft.com/dbazure/download/insider/29995c8b2db54a35ddb7b6c1fef20e4238828481/VSCode-darwin-x64.dmg";
-    hash = "sha256-oDl+iUq+s5X0ZIRlvLyMwChr5Kt5iOPiNcaJ6z2r6M8=";
+    url = "https://vscode.download.prss.microsoft.com/dbazure/download/insider/c8a9e84ff2ee7145a054e64601e1e08d43ac3951/VSCode-darwin-x64.dmg";
+    hash = "sha256-gHUzdaZv7rqcs5qBp7b11iXQvjZ5pMi8V7cA5cdEC9c=";
   };
   aarch64-darwin = fetchurl {
-    url = "https://vscode.download.prss.microsoft.com/dbazure/download/insider/29995c8b2db54a35ddb7b6c1fef20e4238828481/VSCode-darwin-arm64.dmg";
-    hash = "sha256-bzcR2xDpp8525cyFAt0hh5dr58M5KNutYz7zGK9Cjb4=";
+    url = "https://vscode.download.prss.microsoft.com/dbazure/download/insider/c8a9e84ff2ee7145a054e64601e1e08d43ac3951/VSCode-darwin-arm64.dmg";
+    hash = "sha256-Khfzqs6Rai8RMON/XTSDYNniUAWH5eLTU2sA1+/5SFw=";
   };
 }
